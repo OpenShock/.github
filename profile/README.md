@@ -36,10 +36,6 @@ We currently mainly focus on controlling premade shockers via esp32 using 433 MH
 You can find the officially hosted instance at [openshock.app](https://openshock.app)
 
 
-## Security
-
-Found a security vulnerability? Please report it privately. See our [security policy](https://github.com/OpenShock/.github/blob/main/SECURITY.md).
-
 ## Contributing and support
 
 - [Contributing guide](https://github.com/OpenShock/.github/blob/main/CONTRIBUTING.md)
@@ -49,3 +45,11 @@ Found a security vulnerability? Please report it privately. See our [security po
 
 ## Discord
 https://discord.gg/OpenShock
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
